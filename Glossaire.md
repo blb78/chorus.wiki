@@ -10,8 +10,10 @@ J'ai commencé par créer une page sur [les thermes Agile](https://github.com/bl
 
 Il serait donc intéressant (notamment pour moi) de connaître la langue de ce métier via un glossaire.
 
-## GLOSSAIRE
-- BSDD : bon de suivi de déchets dangeureux
+Terme        | Définition
+------------ | -------------
+BSDD | bon de suivi de déchets dangeureux
+BSD | bon de suivi de déchets
 
 
 
