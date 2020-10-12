@@ -1,7 +1,7 @@
 Welcome to the chorus wiki!
 
 ---
-# AGILIE
+# AGILE
 **EPIC**
 > Composant stratégique, une epic est un travail important qui peut être découpé en un certain nombre de petites stories.
 
