@@ -1,2 +1,0 @@
--[Glossaire métier](https://github.com/blb78/chorus/wiki/Glossaire-M%C3%A9tier)
--[Glossaire méthodologique](https://github.com/blb78/chorus/wiki/Glossaire-M%C3%A9thodologique)
